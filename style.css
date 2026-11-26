@@ -1,0 +1,447 @@
+
+/* =========================
+   GOOGLE FONTS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* =========================
+   GENERAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-color: #f8f4f2;
+    --section-color: #eee5e2;
+    --card-color: #fffdfc;
+    --accent-color: #b77988;
+    --accent-hover: #9e6272;
+    --text-color: #44343a;
+    --muted-color: #78676d;
+    --border-color: #e4d3d0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--accent-hover);
+}
+
+section {
+    padding: 90px 10%;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* REMOVE HEADING UNDERLINE */
+
+section h2::after {
+    content: none;
+    display: none;
+}
+
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
+header {
+    background-color: #fdfaf9;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 3px 15px rgba(120, 80, 90, 0.04);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #f8f4f2, #eee2e2, #f3e9e6);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    font-weight: 800;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* REMOVE HERO UNDERLINE */
+
+.hero h2::after {
+    content: none;
+    display: none;
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--muted-color);
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: 800;
+    box-shadow: 0 5px 15px rgba(183, 121, 136, 0.18);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(183, 121, 136, 0.22);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    background-color: #fdfaf9;
+}
+
+#about p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: var(--muted-color);
+    font-size: 1.05rem;
+}
+
+#about a {
+    font-weight: 800;
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+#skills {
+    background-color: var(--section-color);
+}
+
+#skills article {
+    background-color: var(--card-color);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 5px 20px rgba(120, 80, 90, 0.04);
+    transition: 0.3s;
+}
+
+#skills article:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+    box-shadow: 0 10px 25px rgba(120, 80, 90, 0.10);
+}
+
+#skills h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+#skills p {
+    color: var(--muted-color);
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+#projects {
+    background-color: var(--bg-color);
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    min-width: 0;
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 22px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 5px 20px rgba(120, 80, 90, 0.04);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #d5a8b2;
+    box-shadow: 0 12px 30px rgba(120, 80, 90, 0.10);
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text-color);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.project-card p {
+    color: var(--muted-color);
+    margin-bottom: 15px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 5px;
+    font-weight: 800;
+}
+
+.tech-stack {
+    font-size: 0.9rem;
+    color: var(--accent-color) !important;
+}
+
+/* =========================
+   CAPSTONE SECTION
+========================= */
+
+#capstone {
+    background-color: var(--section-color);
+}
+
+#capstone article {
+    background-color: var(--card-color);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 5px 20px rgba(120, 80, 90, 0.04);
+    transition: 0.3s;
+}
+
+.capstone-card:hover {
+    transform: translateY(-5px);
+    border-color: #d5a8b2;
+    box-shadow: 0 10px 25px rgba(120, 80, 90, 0.10);
+}
+
+#capstone h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+#capstone p {
+    color: var(--muted-color);
+    margin-bottom: 15px;
+}
+
+/* CAPSTONE IMAGE */
+
+.capstone-card img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 16px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: #fdfaf9;
+}
+
+#contact p {
+    margin-bottom: 15px;
+    color: var(--muted-color);
+}
+
+#contact a {
+    font-weight: 800;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #e9dcd9;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--border-color);
+    color: var(--muted-color);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    section h2 {
+        font-size: 2.1rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fdfaf9;
+        padding: 20px 5%;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}
